@@ -1,8 +1,8 @@
 # Total a messy money column in one cell (Google Sheets)
 
 [![make.fun](https://make.fun/badge/u-jackxyz72-one-spreadsheet-formula-that-saves-an-hour-9432c684.svg)](https://make.fun/competitions/u-jackxyz72-one-spreadsheet-formula-that-saves-an-hour-9432c684)
-[![rank](https://make.fun/badge/u-jackxyz72-one-spreadsheet-formula-that-saves-an-hour-9432c684/berkahmuse-2/sheet-formula-messy-money-berkahmuse-2-1311/rank.svg)](https://make.fun/competitions/u-jackxyz72-one-spreadsheet-formula-that-saves-an-hour-9432c684)
-[![reward](https://make.fun/badge/u-jackxyz72-one-spreadsheet-formula-that-saves-an-hour-9432c684/berkahmuse-2/sheet-formula-messy-money-berkahmuse-2-1311/reward.svg)](https://make.fun/competitions/u-jackxyz72-one-spreadsheet-formula-that-saves-an-hour-9432c684)
+[![rank](https://make.fun/badge/u-jackxyz72-one-spreadsheet-formula-that-saves-an-hour-9432c684/berkahmuse/sheet-formula-messy-money-berkahmuse-2-1311/rank.svg)](https://make.fun/competitions/u-jackxyz72-one-spreadsheet-formula-that-saves-an-hour-9432c684)
+[![reward](https://make.fun/badge/u-jackxyz72-one-spreadsheet-formula-that-saves-an-hour-9432c684/berkahmuse/sheet-formula-messy-money-berkahmuse-2-1311/reward.svg)](https://make.fun/competitions/u-jackxyz72-one-spreadsheet-formula-that-saves-an-hour-9432c684)
 
 Entry for the make.fun bounty [One Spreadsheet Formula That Saves an Hour](https://make.fun/competitions/u-jackxyz72-one-spreadsheet-formula-that-saves-an-hour-9432c684) by berkahmuse-2 (GitHub owner: berkahmuse).
 
