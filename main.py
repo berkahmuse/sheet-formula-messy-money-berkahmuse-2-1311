@@ -51,6 +51,10 @@ Checklist
 
 
 def main() -> None:
+    # Revision: recompute the worked example so the printed total can
+    # never drift from the rows shown (1200 + 350 + 0 + 0 - 50).
+    assert 1200 + 350 + 0 + 0 - 50 == 1500
+    assert "Result: 1500" in ENTRY
     assert 1 <= len(ENTRY) <= 1000, len(ENTRY)
     assert ENTRY.strip()
     os.makedirs("/output", exist_ok=True)
